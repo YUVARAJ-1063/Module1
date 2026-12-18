@@ -20,6 +20,7 @@ if a % 2 == 0:
 else:
     print("ODD")
 ```
+
 ## Output
 ![alt text](<Screenshot 2026-12-18 211504.png>)
 ## Result

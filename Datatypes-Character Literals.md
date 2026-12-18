@@ -12,6 +12,7 @@ To write a Python program that prints the characters `'T'` and `'a'` using chara
 print('T')
 print('a')
 
+
 ```
 ## Output
 ![alt text](<Screenshot 2026-12-18 213258.png>)

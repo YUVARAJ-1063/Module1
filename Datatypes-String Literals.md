@@ -15,6 +15,7 @@ men_stepped_on_the_moon = input("Enter a string: ")
 print(men_stepped_on_the_moon)
 ```
 ## Output
+
 ![alt text](<Screenshot 2026-12-18 213918.png>)
 ## Result
 Thus, the Python program to read and print a string was executed successfully.

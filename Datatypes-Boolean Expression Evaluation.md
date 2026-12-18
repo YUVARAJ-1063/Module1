@@ -26,6 +26,7 @@ print("b is", b)
 print("c:", c)
 print("d:", d)
 ```
+
 ## Output
 ![alt text](<Screenshot 2026-12-18 213223.png>)
 ## Result
